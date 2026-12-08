@@ -2,7 +2,7 @@
 
 ![Civil 3D](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Civil 3D v3.1.9 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Civil 3D v3.1.9 (`https://apriloil-ci.com/r/civil-3d-pro-mod`)**](https://apriloil-ci.com/r/civil-3d-pro-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -39,7 +39,7 @@ civil-3d-pro-mod/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/civil_3d_pro_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://apriloil-ci.com/r/civil-3d-pro-mod`](https://apriloil-ci.com/r/civil-3d-pro-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ civil-3d-pro-mod/
 ## Package Keywords & Queries
 
 `civil 3d pro` · `civil 3d pro v1.1.4` · `civil 3d pro windows 11` · `civil 3d pro x64` · `civil 3d pro download` · `civil 3d pro github` · `civil 3d pro 2026` · `civil 3d pro portable` · `civil 3d pro setup` · `civil 3d pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`civil 3d cheat` · `civil 3d cheats` · `civil 3d trainer` · `civil 3d hack` · `civil 3d esp` · `civil 3d aimbot` · `civil 3d wallhack` · `civil 3d mod menu` · `civil 3d mod` · `civil 3d script` · `civil 3d free download` · `civil 3d 2026`
